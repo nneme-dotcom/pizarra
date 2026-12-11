@@ -49,7 +49,7 @@ export const PRODUCTS: ProductInfo[] = [
   { id: 'ORG', short: 'Fases', name: 'Fases del aula y memoria', deadline: '2026-12-26', points: null, min: null },
   { id: 'P1', short: 'P1', name: 'Front-end con Angular', deadline: '2026-10-27', points: 25, min: 7.5 },
   { id: 'P2', short: 'P2', name: 'Persistencia en Firebase', deadline: '2026-11-17', points: 35, min: 17.5 },
-  { id: 'P3', short: 'P3', name: 'Interfaz móvil React Native', deadline: '2026-12-08', points: 35, min: 17.5 },
+  { id: 'P3', short: 'P3', name: 'Interfaz móvil React Native', deadline: '2026-12-11', points: 35, min: 17.5 },
   { id: 'P4', short: 'P4', name: 'Notificaciones push', deadline: '2026-12-21', points: 15, min: 7.5 },
 ];
 export const PRODUCT_IDS = PRODUCTS.map((p) => p.id);
